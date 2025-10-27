@@ -143,3 +143,4 @@ The client's `VITE_API_BASE_URL` should point to the server address (default: `h
 Feel free to open issues or submit pull requests for feedback, suggestions, and improvements.
 
 Happy coding! 🚀
+
