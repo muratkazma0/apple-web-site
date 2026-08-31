@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react";
 import Layout from "../components/Layout/Layout";
-import SupportHero from "../components/Support/SupportHero";
-import SupportDevices from "../components/Support/SupportDevices";
-import SupportOptions from "../components/Support/SupportOptions";
-import SupportSearch from "../components/Support/SupportSearch";
-import SupportFeatures from "../components/Support/SupportFeatures";
-import SupportContent from "../components/Support/SupportContent";
-import SupportSkeleton from "../components/Support/SupportSkeleton";
+import Hero from "../components/Support/Hero";
+import Devices from "../components/Support/Devices";
+import Options from "../components/Support/Options";
+import Search from "../components/Support/Search";
+import Features from "../components/Support/Features";
+import Content from "../components/Support/Content";
+import Skeleton from "../components/Support/Skeleton";
 
 export default function SupportPage() {
   const [loading, setLoading] = useState(true);
@@ -21,19 +21,19 @@ export default function SupportPage() {
   }, []);
 
   if (loading) {
-    return <SupportSkeleton />;
+    return <Skeleton />;
   }
 
   return (
     <Layout>
       <div className="relative mt-2 font-sans">
-        <SupportHero />
-        <SupportDevices />
+        <Hero />
+        <Devices />
         <hr className="mt-22 bg-gray-300 border-0 h-px" />
-        <SupportOptions />
-        <SupportSearch />
-        <SupportFeatures />
-        <SupportContent />
+        <Options />
+        <Search />
+        <Features />
+        <Content />
       </div>
     </Layout>
   );

@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { API_BASE_URL } from "../../lib/api";
-import IphoneHeroSkeleton from "./IphoneHeroSkeleton";
+import Skeleton from "./Skeleton";
 
 const IphoneHero = () => {
   const [loading, setLoading] = useState(true);
@@ -11,85 +11,79 @@ const IphoneHero = () => {
   }, []);
 
   if (loading) {
-    return <IphoneHeroSkeleton />;
+    return <Skeleton />;
   }
 
   return (
     <div className="bg-gray-100 overflow-x-hidden">
-      <div className="bg-gray-100 flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-12 mt-1 h-auto sm:h-25 px-4 sm:px-0">
-        <div className="grid grid-cols-4 sm:flex gap-4 sm:gap-12">
-          <img
-            src={img("iphone14_pro_6.svg")}
-            alt="iphone_devices"
-            className="w-full h-12 sm:h-auto sm:w-auto object-contain"
-          />
-          <img
-            src={img("iphone14_6.svg")}
-            alt="iphone_devices"
-            className="w-full h-12 sm:h-auto sm:w-auto object-contain"
-          />
-          <img
-            src={img("iphone13_6.svg")}
-            alt="iphone_devices"
-            className="w-full h-12 sm:h-auto sm:w-auto object-contain"
-          />
-          <img
-            src={img("iphone_se_6.svg")}
-            alt="iphone_devices"
-            className="w-full h-12 sm:h-auto sm:w-auto object-contain"
-          />
-        </div>
-        <div className="grid grid-cols-4 sm:flex gap-4 sm:gap-12">
-          <img
-            src={img("iphone12_6.svg")}
-            alt="iphone_devices"
-            className="w-full h-12 sm:h-auto sm:w-auto object-contain"
-          />
-          <img
-            src={img("compare6.svg")}
-            alt="iphone_devices"
-            className="w-full h-12 sm:h-auto sm:w-auto object-contain"
-          />
-          <img
-            src={img("airpods6.svg")}
-            alt="iphone_devices"
-            className="w-full h-12 sm:h-auto sm:w-auto object-contain"
-          />
-          <img
-            src={img("airtag6.svg")}
-            alt="iphone_devices"
-            className="w-full h-12 sm:h-auto sm:w-auto object-contain"
-          />
-        </div>
-        <div className="grid grid-cols-4 sm:flex gap-4 sm:gap-12">
-          <img
-            src={img("accessories6.svg")}
-            alt="iphone_devices"
-            className="w-full h-12 sm:h-auto sm:w-auto object-contain"
-          />
-          <img
-            src={img("apple_card6.svg")}
-            alt="iphone_devices"
-            className="w-full h-12 sm:h-auto sm:w-auto object-contain"
-          />
-          <img
-            src={img("ios_16.svg")}
-            alt="iphone_devices"
-            className="w-full h-12 sm:h-auto sm:w-auto object-contain"
-          />
-          <img
-            src={img("shop_iphone6.svg")}
-            alt="iphone_devices"
-            className="w-full h-12 sm:h-auto sm:w-auto object-contain"
-          />
-        </div>
+      <div className="bg-gray-100 flex overflow-x-auto justify-start sm:justify-center items-center gap-6 sm:gap-10 py-4 px-4 sm:px-8 max-w-[1280px] mx-auto scrollbar-none">
+        <img
+          src={img("iphone14_pro_6.svg")}
+          alt="iPhone 14 Pro"
+          className="h-10 sm:h-12 w-auto flex-shrink-0 object-contain"
+        />
+        <img
+          src={img("iphone14_6.svg")}
+          alt="iPhone 14"
+          className="h-10 sm:h-12 w-auto flex-shrink-0 object-contain"
+        />
+        <img
+          src={img("iphone13_6.svg")}
+          alt="iPhone 13"
+          className="h-10 sm:h-12 w-auto flex-shrink-0 object-contain"
+        />
+        <img
+          src={img("iphone_se_6.svg")}
+          alt="iPhone SE"
+          className="h-10 sm:h-12 w-auto flex-shrink-0 object-contain"
+        />
+        <img
+          src={img("iphone12_6.svg")}
+          alt="iPhone 12"
+          className="h-10 sm:h-12 w-auto flex-shrink-0 object-contain"
+        />
+        <img
+          src={img("compare6.svg")}
+          alt="Compare"
+          className="h-10 sm:h-12 w-auto flex-shrink-0 object-contain"
+        />
+        <img
+          src={img("airpods6.svg")}
+          alt="AirPods"
+          className="h-10 sm:h-12 w-auto flex-shrink-0 object-contain"
+        />
+        <img
+          src={img("airtag6.svg")}
+          alt="AirTag"
+          className="h-10 sm:h-12 w-auto flex-shrink-0 object-contain"
+        />
+        <img
+          src={img("accessories6.svg")}
+          alt="Accessories"
+          className="h-10 sm:h-12 w-auto flex-shrink-0 object-contain"
+        />
+        <img
+          src={img("apple_card6.svg")}
+          alt="Apple Card"
+          className="h-10 sm:h-12 w-auto flex-shrink-0 object-contain"
+        />
+        <img
+          src={img("ios_16.svg")}
+          alt="iOS 16"
+          className="h-10 sm:h-12 w-auto flex-shrink-0 object-contain"
+        />
+        <img
+          src={img("shop_iphone6.svg")}
+          alt="Shop iPhone"
+          className="h-10 sm:h-12 w-auto flex-shrink-0 object-contain"
+        />
       </div>
 
-      <div className="flex justify-center items-center w-full h-auto -mb-24 sm:max-w-screen-2xl sm:h-[1135px]">
+      <div className="flex justify-center items-center w-full max-w-[1280px] mx-auto py-4 px-4">
         <img
           src={img("big_and_bigger.svg")}
-          alt="apple-img"
-          className="w-full h-auto sm:w-auto sm:h-full"
+          alt="Big and Bigger iPhone"
+          className="w-full h-auto object-contain rounded-2xl"
         />
       </div>
 

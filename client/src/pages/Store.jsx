@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import Layout from "../components/Layout/Layout";
-import StoreContent from "../components/Store/StoreContent";
-import StoreSkeleton from "../components/Store/StoreSkeleton";
+import Content from "../components/Store/Content";
+import Skeleton from "../components/Store/Skeleton";
 
 export default function StorePage() {
   const [loading, setLoading] = useState(true);
@@ -11,12 +11,12 @@ export default function StorePage() {
   }, []);
 
   if (loading) {
-    return <StoreSkeleton />;
+    return <Skeleton />;
   }
 
   return (
     <Layout>
-      <StoreContent />
+      <Content />
     </Layout>
   );
 }

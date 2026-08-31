@@ -11,7 +11,7 @@ import AccessoriesPage from "./pages/Accessories";
 import Tv from "./pages/Tv";
 import SupportPage from "./pages/Support";
 import IphonePage from "./pages/Iphone";
-import SpinnerLoading from "./components/Common/SpinnerLoading";
+import Spinner from "./components/Common/Spinner";
 
 function AppContent() {
   const [loading, setLoading] = useState(false);
@@ -27,7 +27,7 @@ function AppContent() {
   }, [location.pathname]);
 
   if (loading) {
-    return <SpinnerLoading />;
+    return <Spinner />;
   }
 
   return (

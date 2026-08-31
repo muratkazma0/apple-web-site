@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
 import Layout from "../components/Layout/Layout";
-import AccessoriesHero from "../components/Accessories/AccessoriesHero";
-import AccessoriesSearch from "../components/Accessories/AccessoriesSearch";
-import AccessoriesBrowseStrips from "../components/Accessories/AccessoriesBrowseStrips";
-import AccessoriesFeaturedSections from "../components/Accessories/AccessoriesFeaturedSections";
-import AccessoriesSkeleton from "../components/Accessories/AccessoriesSkeleton";
+import Hero from "../components/Accessories/Hero";
+import Search from "../components/Accessories/Search";
+import BrowseStrips from "../components/Accessories/BrowseStrips";
+import FeaturedSections from "../components/Accessories/FeaturedSections";
+import Skeleton from "../components/Accessories/Skeleton";
 
 export default function AccessoriesPage() {
   const [loading, setLoading] = useState(true);
@@ -19,15 +19,15 @@ export default function AccessoriesPage() {
   }, []);
 
   if (loading) {
-    return <AccessoriesSkeleton />;
+    return <Skeleton />;
   }
 
   return (
     <Layout>
-      <AccessoriesHero />
-      <AccessoriesSearch />
-      <AccessoriesBrowseStrips />
-      <AccessoriesFeaturedSections />
+      <Hero />
+      <Search />
+      <BrowseStrips />
+      <FeaturedSections />
     </Layout>
   );
 }

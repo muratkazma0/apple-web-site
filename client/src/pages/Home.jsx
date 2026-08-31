@@ -1,10 +1,10 @@
 import Layout from "../components/Layout/Layout";
-import SkeletonLoader from "../components/Home/SkeletonLoader";
+import Skeleton from "../components/Home/Skeleton";
 import ShoppingEvent from "../components/Home/ShoppingEvent";
 import Spirited from "../components/Home/Spirited";
 import ProductBanner from "../components/Home/ProductBanner";
 import PromoTiles from "../components/Home/PromoTiles";
-import HomeSlider from "../components/Home/HomeSlider";
+import Slider from "../components/Home/Slider";
 import { useEffect, useState } from "react";
 
 export default function Home() {
@@ -15,7 +15,7 @@ export default function Home() {
   }, []);
 
   if (loading) {
-    return <SkeletonLoader />;
+    return <Skeleton />;
   }
 
   return (
@@ -24,7 +24,7 @@ export default function Home() {
       <Spirited />
       <ProductBanner />
       <PromoTiles />
-      <HomeSlider />
+      <Slider />
     </Layout>
   );
 }

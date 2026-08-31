@@ -4,29 +4,30 @@ export default function Spirited() {
   const bg = `${API_BASE_URL}/public/spireted.svg`;
 
   return (
-    <div className="relative flex justify-center -mt-18">
-      <h2
-        className="absolute z-10 text-2xl sm:text-3xl md:text-4xl font-bold text-[#DED2B9]
-                     top-45 left-6 sm:left-12 md:left-24 lg:left-60 xl:left-[320px]"
-      >
-        Will Ferrell
-      </h2>
+    <div className="relative w-full max-w-[1280px] mx-auto my-4 overflow-hidden rounded-xl bg-black">
+      <div className="relative w-full">
+        <img
+          src={bg}
+          alt="Spirited Movie Poster"
+          className="w-full h-auto object-cover min-h-[300px]"
+        />
 
-      <h2
-        className="absolute z-10 text-2xl sm:text-3xl md:text-4xl font-bold text-[#DED2B9]
-                     top-45 right-6 sm:right-12 md:right-24 lg:right-60 xl:right-[320px]"
-      >
-        Ryan Reynolds
-      </h2>
+        {/* Top Actor Names Overlay */}
+        <div className="absolute top-[8%] left-0 right-0 px-4 flex justify-between max-w-4xl mx-auto text-[#DED2B9] font-bold text-lg sm:text-2xl md:text-4xl pointer-events-none">
+          <span>Will Ferrell</span>
+          <span>Ryan Reynolds</span>
+        </div>
 
-      <p className="absolute mt-170 text-xl sm:text-2xl md:text-3xl text-gray-100 w-full text-center px-4">
-        A new musical comedy based on a holiday classic.
-      </p>
-      <p className="absolute mt-185 text-lg sm:text-xl md:text-2xl text-gray-300 w-full text-center px-4">
-        Now streaming
-      </p>
-
-      <img src={bg} alt="Spirited Movie Poster" className="max-w-full h-auto" />
+        {/* Bottom Subtitle Overlay */}
+        <div className="absolute bottom-[8%] left-0 right-0 px-4 text-center space-y-1">
+          <p className="text-sm sm:text-xl md:text-2xl font-semibold text-white drop-shadow">
+            A new musical comedy based on a holiday classic.
+          </p>
+          <p className="text-xs sm:text-base md:text-lg text-gray-300 font-medium drop-shadow">
+            Now streaming
+          </p>
+        </div>
+      </div>
     </div>
   );
 }

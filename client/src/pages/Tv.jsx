@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import Layout from "../components/Layout/Layout";
-import AppleTvHero from "../components/Tv/AppleTvHero";
-import SmartHomeFeatures from "../components/Tv/SmartHomeFeatures";
-import TvSkeleton from "../components/Tv/TvSkeleton";
+import Hero from "../components/Tv/Hero";
+import Features from "../components/Tv/Features";
+import Skeleton from "../components/Tv/Skeleton";
 
 const Tv = () => {
   const [loading, setLoading] = useState(true);
@@ -17,13 +17,13 @@ const Tv = () => {
   }, []);
 
   if (loading) {
-    return <TvSkeleton />;
+    return <Skeleton />;
   }
 
   return (
     <Layout>
-      <AppleTvHero />
-      <SmartHomeFeatures />
+      <Hero />
+      <Features />
     </Layout>
   );
 };
