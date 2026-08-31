@@ -2,11 +2,7 @@
 
 This repository contains a full-stack sample project based on the Apple.com experience. The project consists of a Fastify-based Node.js API server (with MongoDB/Mongoose for product data), a `public` folder for static SVG assets, and a Vite + React client application. This project does not include user registration/authentication.
 
-### Demo Link
-
-[![Apple Website Demo](./assets/apple-sc.png)](https://apple-web-siteui.vercel.app)
-
-**Live Demo:** [https://apple-web-siteui.vercel.app](https://apple-web-siteui.vercel.app)
+![Apple Website Demo](./assets/apple-sc.png)
 
 ### Design Source
 
